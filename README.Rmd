@@ -1,0 +1,79 @@
+---
+output: github_document
+---
+
+```{r, include = FALSE}
+knitr::opts_chunk$set(
+  collapse = TRUE,
+  comment = "#>",
+  fig.path = "man/figures/README-",
+  out.width = "100%"
+)
+
+```
+
+# EzExplorer: Simple Data Analysis Tool
+
+[](https://www.google.com/search?q=https://github.com/AsalllB/EzExplorer/actions)
+Welcome to **EzExplorer**!
+
+This package is designed to automate the **Exploratory Data Analysis (EDA)** process. With this tool, you can obtain a summary of descriptive statistics and plot data distribution charts with just a single command.
+
+## 📦 Installation
+
+You can install the development version of this package directly from GitHub:
+
+```r
+# install.packages("devtools")
+devtools::install_github("AsalllB/EzExplorer")
+
+```
+
+## 🚀 Usage Example
+
+Here we demonstrate how this package works on the famous `iris` dataset.
+Note that the plots below are generated automatically by the package:
+
+```{r example}
+library(EzExplorer)
+
+# Load sample data
+data(iris)
+
+# Run quick analysis
+# This function automatically detects numeric columns and plots them
+results <- quick_analyze(iris)
+
+```
+
+As you can see, the mean and standard deviation were calculated, and histograms were plotted automatically.
+
+---
+
+## 🛠️ Developer Tips
+
+If you want to contribute to this package or modify it, follow these steps:
+
+
+1. **Install Requirements:** If you want to run the R code or update it,
+   you can install the package dev dependencies by running:
+
+```bash
+Rscript setup.r
+```
+
+2. **Update Documentation:** If you change the R code or comments (roxygen2 headers), run this command to update `NAMESPACE` and `.Rd` files:
+```r
+devtools::document()
+
+```
+
+3. **Rebuild README:** If you edit `README.Rmd`, you must regenerate `README.md` for GitHub to display changes correctly. Run:
+```r
+rmarkdown::render("README.Rmd", output_format = "github_document")
+
+```
+
+---
+
+**Created by:** AsalB

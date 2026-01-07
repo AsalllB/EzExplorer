@@ -1,0 +1,18 @@
+Package: EzExplorer
+Title: A Simple Data Exploration Tool
+Version: 0.1.0
+Authors@R: person("Asal", "Baghernia", email = "asalb@example.com", role = c("aut", "cre"))
+Description: This package provides functions to automatically calculate summary statistics for numeric columns in a dataset and plot basic histograms.
+License: MIT
+Encoding: UTF-8
+LazyData: true
+RoxygenNote: 7.3.3
+Imports:
+    graphics,
+    stats,
+    ggplot2 
+Suggests:
+    rmarkdown,
+    knitr,
+    devtools
+
